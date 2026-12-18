@@ -1,0 +1,29 @@
+name: Redraw
+on:
+  schedule:
+    - cron: "10 19 * * *" # 12:40 am in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redraw
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - run: python3 -B art/update.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save if anything changed
+        run: |
+          git add README.md images
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Redraw from today's activity"
+          git push

@@ -76,7 +76,7 @@ Every key you press gets a sound, on any keyboard. Nib, a small character on you
 <p align="center">
 <a href="https://github.com/Bhushan-Aditya/Revenue-Pilot"><img src="images/ticket.svg" width="49%" alt="Revenue Pilot, drawn as a boarding pass: flight delay and simulated revenue predictions. Python, Spring Boot, React"></a>
 <a href="https://github.com/Bhushan-Aditya/Polaroid"><img src="images/polaroid.svg" width="49%" alt="Polaroid: an instant camera for iPhone that prints and develops your photo. SwiftUI"></a>
-<a href="https://aditya-bhushan-portfolio.vercel.app/#awards"><img src="images/keypad.svg" width="49%" alt="PermitFlow IVR: farmers in the Nilgiris book heavy machinery by phone keypad. Nilgiri Impact Challenge winner. FastAPI, Twilio, Supabase"></a>
+<a href="https://github.com/Bhushan-Aditya/permitflow-preview"><img src="images/keypad.svg" width="49%" alt="PermitFlow IVR: farmers in the Nilgiris book heavy machinery by phone keypad. Nilgiri Impact Challenge winner. FastAPI, Twilio, Supabase"></a>
 <a href="https://github.com/swiftlang/sourcekit-lsp/pulls?q=is%3Apr+author%3ABhushan-Aditya+is%3Amerged"><img src="images/pulls.svg" width="49%" alt="Three small fixes merged into sourcekit-lsp, Swift's official language server"></a>
 </p>
 

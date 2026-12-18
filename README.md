@@ -44,34 +44,6 @@ Suminagashi is the Japanese art of marbling ink on water. Tap to drop ink, drag 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://aditya-bhushan-portfolio.vercel.app/#projects"><img src="images/umbra.jpg" width="100%" alt="Umbra"></a>
-
-### [Umbra](https://aditya-bhushan-portfolio.vercel.app/#projects)
-
-*The physics of shadows, made playful*
-
-It splits a shadow into its umbra, penumbra and antumbra, then shows the odd things shadows do. Your guide is Morphy, a 3D shadow I modelled in Blender. **Swift Student Challenge winner, 2026.**
-
-<sub>SwiftUI · SceneKit · Blender</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://aditya-bhushan-portfolio.vercel.app/#projects"><img src="images/cosmo.jpg" width="100%" alt="Cosmo"></a>
-
-### [Cosmo](https://aditya-bhushan-portfolio.vercel.app/#projects)
-
-*A guided tour of the universe*
-
-Walk the solar system planet by planet, sort proven physics from open theories, and come back for a daily ten-question quiz. **Swift Student Challenge winner, 2025.**
-
-<sub>SwiftUI · Swift Playgrounds</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 <a href="https://github.com/Bhushan-Aditya/relic-preview"><img src="images/relic.jpg" width="100%" alt="Relic: Lighthouse Keepers"></a>
 
 ### [Relic: Lighthouse Keepers](https://github.com/Bhushan-Aditya/relic-preview)

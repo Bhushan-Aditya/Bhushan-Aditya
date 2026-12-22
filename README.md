@@ -108,4 +108,4 @@ Every key you press gets a sound, on any keyboard. Nib, a small character on you
 
 <img src="images/ink.svg" width="100%" alt="Suminagashi ink rings made from a year of GitHub activity">
 
-<p align="center"><sub>314 contributions over 104 days, marbled the way Sumi does it. Each week I worked is a drop of ink, and bigger weeks are bigger drops. Newer drops push the older ones outward.</sub></p>
+<p align="center"><sub>313 contributions over 104 days, marbled the way Sumi does it. Each week I worked is a drop of ink, and bigger weeks are bigger drops. Newer drops push the older ones outward.</sub></p>
